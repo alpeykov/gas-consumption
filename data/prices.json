@@ -1,29 +1,29 @@
 {
-  "updated": "2026-11-03T12:55:45+00:00",
+  "updated": "2026-12-03T05:26:15+00:00",
   "regions": [
     {
       "name": "Овергаз Мрежи",
-      "price": 83.53,
-      "uploaded": "2026-11-01",
-      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/11/TSENA-SAJT_red.pdf"
+      "price": 90.22,
+      "uploaded": "2026-12-01",
+      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red.pdf"
     },
     {
       "name": "Общини Банско и Разлог",
-      "price": 100.04,
-      "uploaded": "2026-11-01",
-      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/11/TSENA-SAJT_red-KPG-Bansko-i-Razlog.pdf"
+      "price": 106.73,
+      "uploaded": "2026-12-01",
+      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red-KPG-Bansko-i-Razlog.pdf"
     },
     {
       "name": "Община Бяла",
-      "price": 105.33,
-      "uploaded": "2026-11-01",
-      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/11/TSENA-SAJT_red-KPG-Byala.pdf"
+      "price": 112.02,
+      "uploaded": "2026-12-01",
+      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red-KPG-Byala.pdf"
     },
     {
       "name": "Община Карнобат",
-      "price": 101.06,
-      "uploaded": "2026-11-01",
-      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/11/TSENA-SAJT_red-KPG-Karnobat.pdf"
+      "price": 107.75,
+      "uploaded": "2026-12-01",
+      "pdf": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red-KPG-Karnobat.pdf"
     }
   ]
 }
